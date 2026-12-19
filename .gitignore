@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build & Runtime Outputs
+dist/
+dist-ssr/
+build/
+coverage/
+dev-dist/
+server.js
+
+# Environment & Secrets (NEVER commit real keys!)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+*serviceAccount*.json
+*credentials*.json
+firebase-adminsdk-*.json
+
+# Firebase / Cloudflare / Tooling Caches
+.firebase/
+.wrangler/
+.cache/
+.vite/
+.playwright-cli/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Logs & OS Artifacts
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+.idea/
